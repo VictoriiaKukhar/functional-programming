@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Olena", "city": "Kyiv", "transactions": [1200.0, 800.0, -200.0]},
+  {"id": 2, "name": "Andrii", "city": "Lviv", "transactions": [500.0, 400.0]},
+  {"id": 3, "name": "Iryna", "city": "Kyiv", "transactions": [2500.0, 1500.0]},
+  {"id": 4, "name": "Maksym", "city": "Odesa", "transactions": [300.0, 200.0]},
+  {"id": 5, "name": "Sofiia", "city": "Lviv", "transactions": [1900.0, 600.0]}
+]
